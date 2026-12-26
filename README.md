@@ -6,7 +6,7 @@
 Queens, NY
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nabhussain-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/nabhussain)
-[![Email](https://img.shields.io/badge/Email-nabeel%40welltecDefense.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nabeel@welltecDefense.com)
+[![Email](https://img.shields.io/badge/Email-nhussainjee%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nhussainjee@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-SOC%20Portfolio-181717?style=flat-square&logo=github)](https://github.com/nabhjee1)
 
 </div>
