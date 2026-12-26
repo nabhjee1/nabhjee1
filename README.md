@@ -21,16 +21,6 @@ Queens, NY
 
 ---
 
-## Experience
-
-| Role | Organization | Dates | Focus |
-| :--- | :--- | :--- | :--- |
-| **Cybersecurity Analyst** *(Part-time)* | Welltec Defense | Dec 2025 – Present | Lead Huntress EDR monitoring & threat triage, IAM/badge onboarding-offboarding, firewall & switch port hardening, M365 anti-phishing policies, and client incident reporting. |
-| **Cybersecurity & Network Integration Analyst** | Optum | Jan 2023 – Present | Enterprise network integration & cutover validation across acquired healthcare orgs, ForeScout NAC profiling/segmentation, ServiceNow auth/drift investigations (HIPAA), and Windows 11 security-baselined deployments. |
-| **Desktop Support & Systems Engineer** | HP | Jan 2020 – Jun 2023 | Executed VDI migrations (500+ users, VMware Horizon Client) and on-site endpoint remediation in regulated financial/retail environments (Bank of America, Wells Fargo, Nordstrom). |
-| **IT Support Specialist** | Whisk - ShareRide App | Dec 2012 – Jul 2016 | Managed mobile device enrollment (iOS/Android via MaaS360 MDM), endpoint support, and fleet QA testing workflows. |
-
----
 
 ## Threat Hunting & SOC Projects
 
