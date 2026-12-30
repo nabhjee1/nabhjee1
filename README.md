@@ -30,7 +30,7 @@ Queens, NY
 | [**2. Wazuh SIEM & XDR Home Lab**](https://github.com/nabhjee1/wazuh-siem-home-lab ) | Deployed and configured a Wazuh manager/indexer/dashboard environment with **3 connected endpoint agents**, real-time log ingestion, file integrity monitoring, vulnerability assessment, and MITRE ATT&CK-mapped alerting. | Wazuh · Linux · Endpoint Agents · SIEM/XDR | 3 active agents connected | ![Complete](https://img.shields.io/badge/Complete-2ea44f?style=flat-square) |
 | [**3. Automated Phishing & IOC Triage**](https://github.com/nabhjee1/ioc-triage-cli ) | *Modular Python CLI tool that ingests suspicious IPs, domains, and file hashes, queries VirusTotal and AbuseIPDB APIs, and generates markdown triage reports for Tier-2 escalation.* | Python · VirusTotal API · AbuseIPDB API | https://nabhjee1-ioc-triage-demo.streamlit.app/ | ![Complete](https://img.shields.io/badge/Complete-2ea44f?style=flat-square) |
 | **4. Entra ID Sign-In Anomaly Detection** | *Will detect impossible travel, legacy auth abuse, and password-spray patterns in cloud identity logs.* | Microsoft Sentinel · Entra ID · KQL | In Progress | ![In-Progress](https://img.shields.io/badge/InProgress?style=flat&logoColor=green)
-)
+
  |
 
 ---
